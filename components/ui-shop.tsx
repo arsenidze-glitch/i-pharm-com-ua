@@ -1,6 +1,6 @@
 'use client'
 import Link from 'next/link';import {useEffect,useRef} from 'react';import {ArrowUpRight,X,Minus,Plus,ChevronRight,Leaf} from 'lucide-react';import {createPortal} from 'react-dom'
-export function Logo(){return <Link href="/" aria-label="i-Pharm — головна" className="logo"><span className="brandcross"/>i-Pharm<span className="logo-period">.</span></Link>}
+export function Logo(){return <Link href="/" aria-label="i-Pharm — головна" className="logo"><img src="/pharm.svg" alt="" width="40" height="40"/><span>i-Pharm</span></Link>}
 export function More({href,children}:{href:string;children:React.ReactNode}){return <Link className="more" href={href}>{children}<ArrowUpRight size={15}/></Link>}
 export function Title({children,href,label='Переглянути всі'}:{children:React.ReactNode;href?:string;label?:string}){return <div className="sectionTitle"><h2>{children}</h2>{href&&<More href={href}>{label}</More>}</div>}
 export function Crumbs({title}:{title:string}){return <div className="crumb"><Link href="/">Головна</Link><ChevronRight size={13}/><span>{title}</span></div>}
