@@ -1,0 +1,1 @@
+import {Empty} from '@/components/ui-shop';export default function NotFound(){return <Empty title="404 · Сторінку не знайдено" desc="Посилання могло застаріти. Поверніться до каталогу, щоб продовжити покупки."/>}
